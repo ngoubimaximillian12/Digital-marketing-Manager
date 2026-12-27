@@ -78,6 +78,7 @@ Created & maintained by **Paul Bradish**. Add me on [LinkedIn](https://www.linke
 - [ChatGPT](https://openai.com/chatgpt/) - AI-powered content generation.
 - [Claude](https://claude.ai/) - AI assistant for tasks at scale.
 - [Copy.ai](https://www.copy.ai/) - AI-powered copywriting.
+- [Sofia](https://www.sofia-post.com/en) - Draft social captions from product photos and schedule posts in WhatsApp.
 
 ### 🔹 **AI Guides & Resources**
 - [Learn Prompting](https://learnprompting.org/) - Free AI prompt engineering curriculum.
